@@ -1,14 +1,26 @@
 ### WEEK 6
 **Monday, February 26**
+* Present Sound Machine Prototype #1
+* Homework
+  * Work on Sound Machine Prototype #2
+
 
 **Wednesday, February 28**
+* Tool Training Workshop - Making An Enclosure
+* Homework
+  * Finish Sound Machine Prototype #2
 
 ### WEEK 7
 **Monday, March 5**
+* Present Sound Machine Prototype #2
+* Guest - [João Menezes](http://www.joaomenezes.net/news)
+* Homework
+ * Prepare necessary design for Wednesday Workshop
 
 **Wednesday, March 7**
+* Tool Training Workshop - Fabrication for your Sound Machine
 
-# SPRING BREAK
+### SPRING BREAK
 
 ### WEEK 8
 **Wednesday, March 21**
