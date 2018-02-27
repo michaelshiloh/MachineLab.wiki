@@ -1,7 +1,7 @@
 ### WEEK 6
 **Monday, February 26**
 * Present Sound Machine Prototype #1
-* Homework
+* HOMEWORK
   * Work on Sound Machine Prototype #2
 
 
