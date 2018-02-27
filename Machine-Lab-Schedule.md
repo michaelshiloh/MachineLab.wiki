@@ -12,18 +12,23 @@
 
 ### WEEK 7
 **Monday, March 5**
-* Guest - [João Menezes](http://www.joaomenezes.net/news)
 * Present Sound Machine Prototype #2
+* Guest - [João Menezes](http://www.joaomenezes.net/news)
+  * Share Projects
+  * Intro to MaxMSP
 * Homework
   * Prepare necessary design for Wednesday Workshop
 
 **Wednesday, March 7**
 * Tool Training Workshop - Fabrication for your Sound Machine
+* Homework
+  * Work on Sound Machine Project. DUE Monday, March 26
 
 ### SPRING BREAK
 
 ### WEEK 8
 **Wednesday, March 21**
+* Sound Software Workshop with João Menezes 
 
 ### WEEK 9
 **Monday, March 26**
