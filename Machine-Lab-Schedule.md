@@ -1,7 +1,7 @@
 ### WEEK 6
 **Monday, February 26**
 * Present Sound Machine Prototype #1
-* HOMEWORK
+* Homework
   * Work on Sound Machine Prototype #2
 
 
@@ -22,18 +22,27 @@
 **Wednesday, March 7**
 * Tool Training Workshop - Fabrication for your Sound Machine
 * Homework
-  * Work on Sound Machine Project. DUE Monday, March 26
+  * Work on Final Sound Machine Project. DUE Monday, March 26
 
 ### SPRING BREAK
 
 ### WEEK 8
 **Wednesday, March 21**
 * Sound Software Workshop with João Menezes 
+* Homework
+  * Final Sound Machine Project DUE Monday, March 26
 
 ### WEEK 9
 **Monday, March 26**
+* Present Final Sound Machine Project
+* Introduction to Rube Goldberg (RG) Project
+* Homework
+  * Watch RG Videos
+  * Find and share at least one RG project of interest
 
 **Wednesday, March 28**
+* Discuss RG Project
+* Design RG 
 
 ### WEEK 10
 **Monday, April 2**
