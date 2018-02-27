@@ -85,6 +85,6 @@
 * Finish RG Machine
 
 ### WEEK 15
-*** Monday, May 7
+**Monday, May 7**
 * Course Reviews & Wrap-up
 * End of Semester Show
