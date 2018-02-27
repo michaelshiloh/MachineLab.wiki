@@ -28,6 +28,7 @@
 
 ### WEEK 8
 **Wednesday, March 21**
+* Updates on your Sound Project
 * Sound Software Workshop with João Menezes 
 * Homework
   * Final Sound Machine Project DUE Monday, March 26
