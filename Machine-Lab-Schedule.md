@@ -17,7 +17,7 @@
   * Share Projects
   * Intro to MaxMSP
 * Homework
-  * Prepare necessary design for Wednesday Workshop
+  * Prepare necessary design for Wednesday's Workshop Tool Training Workshop
 
 **Wednesday, March 7**
 * Tool Training Workshop - Fabrication for your Sound Machine
