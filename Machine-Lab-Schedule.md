@@ -17,7 +17,7 @@
   * Share Projects
   * Intro to MaxMSP
 * Homework
-  * Prepare necessary design for Wednesday's Workshop Tool Training Workshop
+  * Prepare design for Wednesday's Tool Training Workshop
 
 **Wednesday, March 7**
 * Tool Training Workshop - Fabrication for your Sound Machine
@@ -36,39 +36,55 @@
 ### WEEK 9
 **Monday, March 26**
 * Present Final Sound Machine Project
-* Introduction to Rube Goldberg (RG) Project
+* Introduction to the Rube Goldberg (RG) Machine
+  * Description
+  * Requirements
 * Homework
   * Watch RG Videos
   * Find and share at least one RG project of interest
 
 **Wednesday, March 28**
 * Discuss RG Project
-* Design RG 
+* Decide on Design of RG
+* Homework
+  * Design your section of the RG Machine
 
 ### WEEK 10
 **Monday, April 2**
+* Share RG Designs
 
 **Wednesday, April 4**
+* Begin Building RG Machine
 
 ### WEEK 11
 **Monday, April 9**
+* RG Machine
 
 **Wednesday, April 11**
+* RG Machine
 
 ### WEEK 12
 **Monday, April 16**
+* RG Machine
 
 **Wednesday, April 18**
+* RG Machine
 
 ### WEEK 13
 **Monday, April 23**
+* RG Machine
 
 **Wednesday, April 25**
+* RG Machine
 
 ### WEEK 14
 **Monday, April 30**
+* RG Machine
 
 **Wednesday, May 2**
+* Finish RG Machine
 
 ### WEEK 15
 *** Monday, May 7
+* Course Reviews & Wrap-up
+* End of Semester Show
