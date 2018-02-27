@@ -12,10 +12,10 @@
 
 ### WEEK 7
 **Monday, March 5**
-* Present Sound Machine Prototype #2
 * Guest - [João Menezes](http://www.joaomenezes.net/news)
+* Present Sound Machine Prototype #2
 * Homework
- * Prepare necessary design for Wednesday Workshop
+  * Prepare necessary design for Wednesday Workshop
 
 **Wednesday, March 7**
 * Tool Training Workshop - Fabrication for your Sound Machine
