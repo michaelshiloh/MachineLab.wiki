@@ -22,7 +22,7 @@
 **Wednesday, March 7**
 * Tool Training Workshop - Fabrication for your Sound Machine
 * Homework
-  * Work on Final Sound Machine Project. DUE Monday, March 26
+  * Work on Final Sound Machine Project. DUE Wednesday, March 28
 
 ### SPRING BREAK
 
@@ -31,27 +31,27 @@
 * Updates on your Sound Project
 * Sound Software Workshop with João Menezes 
 * Homework
-  * Final Sound Machine Project DUE Monday, March 26
+  * Final Sound Machine Project DUE Wednesday, March 28
 
 ### WEEK 9
 **Monday, March 26**
+* Work on Sound Machine Project
+* Visit 
+* Homework
+  * Complete Sound Machine Projects
+
+**Wednesday, March 28**
 * Present Final Sound Machine Project
 * Introduction to the Rube Goldberg (RG) Machine
   * Description
   * Requirements
 * Homework
-  * Watch RG Videos
-  * Find and share at least one RG project of interest
-
-**Wednesday, March 28**
-* Discuss RG Project
-* Decide on Design of RG
-* Homework
-  * Design your section of the RG Machine
-
+  * Design your section blueprint of the RG Machine
+ 
 ### WEEK 10
 **Monday, April 2**
 * Share RG Designs
+* Decide on Design of RG
 
 **Wednesday, April 4**
 * Begin Building RG Machine
@@ -76,13 +76,16 @@
 
 **Wednesday, April 25**
 * RG Machine
+* Homework
+  * Individual sections of the RG Machine DUE Monday April 30
 
 ### WEEK 14
 **Monday, April 30**
-* RG Machine
+* Present individual sections
+* Begin assembling sections
 
 **Wednesday, May 2**
-* Finish RG Machine
+* Complete assembly of RG Machine
 
 ### WEEK 15
 **Monday, May 7**
