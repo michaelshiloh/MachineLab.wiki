@@ -36,7 +36,7 @@
 ### WEEK 9
 **Monday, March 26**
 * Work on Sound Machine Project
-* Visit 
+* Visit from Esteban Salvemini - Engineering Instructor
 * Homework
   * Complete Sound Machine Projects
 
