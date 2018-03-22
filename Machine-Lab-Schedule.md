@@ -35,14 +35,18 @@
 
 ### WEEK 9
 **Monday, March 26**
-* Work on Sound Machine Project
-* Visit from Esteban Salvemini - Engineering Instructor
+* Work on Sound Machine Project with João Meneze
 * Homework
-  * Complete Sound Machine Projects
+  * Complete Sound Machine Project
 
 **Wednesday, March 28**
 * Present Final Sound Machine Project
 * Introduction to the Rube Goldberg (RG) Machine
+  * Instrcutors
+    * John Bonner - 
+    * Andrew Riederman - 
+    * Dan Osleeb - 
+    * Esteban Salvemini - Mechanical Engineering 
   * Description
   * Requirements
 * Homework
@@ -50,15 +54,16 @@
  
 ### WEEK 10
 **Monday, April 2**
-* Share RG Designs
-* Decide on Design of RG
+* Share & Discuss RG Designs
+
 
 **Wednesday, April 4**
-* Begin Building RG Machine
+* Decide on Design of RG & Student Pairs
+* Drawing Workshop
 
 ### WEEK 11
 **Monday, April 9**
-* RG Machine
+* Begin Building RG Machine
 
 **Wednesday, April 11**
 * RG Machine
