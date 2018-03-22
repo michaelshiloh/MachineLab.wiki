@@ -1,7 +1,7 @@
 **IM Faculty**  
 Craig Protzel - craig.protzel@nyu.edu
 
-** IM Lab Manager**  
+**IM Lab Manager**  
 Ume Hussain - ume.hussain@nyu.edu
 
 **Music & Computing**  
