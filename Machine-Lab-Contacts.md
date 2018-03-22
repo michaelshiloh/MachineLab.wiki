@@ -1,6 +1,13 @@
-IM Faculty
+**IM Faculty**  
 Craig Protzel - craig.protzel@nyu.edu
 
-Music & Computing
+**Music & Computing**  
 João Menezes - joao.menezes@nyu.edu
 
+**Visual Arts**  
+Andrew Riedermann -  
+Dan Oslbeeb -  
+John Bonner -
+
+**Engineering**  
+Esteban Salvemini - 
