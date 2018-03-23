@@ -35,7 +35,7 @@
 
 ### WEEK 9
 **Monday, March 26**
-* Work on Sound Machine Project with João Meneze
+* Continue working on Sound Machine Project with João Meneze
 * Homework
   * Complete Sound Machine Project
 
@@ -55,7 +55,6 @@
 ### WEEK 10
 **Monday, April 2**
 * Share & Discuss RG Designs
-
 
 **Wednesday, April 4**
 * Decide on Design of RG & Student Pairs
